@@ -2,7 +2,7 @@ import {createContext, useContext, useEffect, useState} from "react";
 import axios from "axios";
 
 export const AuthContext = createContext();
-export const API_BASE_URL = "http://localhost:8080";
+export const API_BASE_URL = "https://musify-production-app-b8co.onrender.com";
 export const useAuth = () =>{
     const context = useContext(AuthContext);
     if(!context){
